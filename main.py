@@ -6,8 +6,8 @@ Stdlib only, deterministic, no network.
 """
 import os
 
-ROAST = "Kotlin is Java after therapy: same trauma, better coping mechanisms, still running on the JVM."
-# Punch lands on the last clause: same JVM, new coping mechanisms.
+ROAST = "Kotlin is Java after therapy: same trauma, better coping mechanisms, still wakes up on the JVM."
+# Punch lands on the last clause: therapy helped, but it still wakes up on the JVM.
 
 def main() -> None:
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
